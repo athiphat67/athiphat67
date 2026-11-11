@@ -47,6 +47,24 @@ As **Team Leader** of team **"SENSUAY"**, I managed the project timeline and led
 
 ---
 
+### 🛡️ Zero Scam Shield — NITMX Fintech Bootcamp 2026
+
+![Role](https://img.shields.io/badge/Role-Tech_Lead-blue?style=for-the-badge)
+![Rank](https://img.shields.io/badge/Finalist-Top_15_of_306_Teams-success?style=for-the-badge)
+
+**Theme:** Stopping authorized-push-payment scams before the money leaves 💸🚨
+
+As **Tech Lead**, I built the detection model behind our *Trust Provenance* idea: check when the trust between two accounts was formed and how, then brake a transfer that looks like a staged scam.
+
+**Key technical work:**
+- **Detection model:** A **LightGBM** detector with **TreeSHAP reason codes** that flags staged scams *before* the largest transfer.
+- **Results:** **60.6% recall** at 20 alerts per 10,000 payments on 1.4M simulated payments, against **3.9%** for the rule-based baseline.
+- **Evaluation rigor:** Found a tie-handling bug that had inflated an earlier result (22.7% reported as 46.5%) and corrected it.
+
+**Stack:** Python · LightGBM · SHAP · pandas
+
+---
+
 ### 🏅 นักขุดทอง (Gold Digger) — Gold Trading AI Signal Generator
 
 ![Course](https://img.shields.io/badge/CN240-Data_Science_for_Signal_Processing-4A148C?style=for-the-badge)
