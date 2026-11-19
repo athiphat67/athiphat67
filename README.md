@@ -1,164 +1,74 @@
-## 👋 Hi, I'm Athiphat Sunsit
+# Hi, I'm Athiphat Sunsit 👋
 
-🎓 3rd-year Computer Engineering student at **Thammasat University** (TSE) · graduating 2028
-🤖 Working on **ML, computer vision, time series, and LLM agents** — from fraud detection and medical imaging to live trading signals
-🔬 I care about honest evaluation: fixed test rules, leakage checks, and strong baselines
-💼 Looking for a **Data Science / AI internship** — May to July 2027
+**3rd-year Computer Engineering student at Thammasat University. I build machine-learning systems for finance, fraud and medical imaging, and I test them as if they'll handle real money (one of them did).**
 
----
+📍 Thailand · 🎓 B.Eng. expected 2028 · 💼 **Looking for a Data Science / AI internship, May – Jul 2027**
 
-## 💻 Tech Stack
-
-**Languages**
-[![My Skills](https://skillicons.dev/icons?i=python,java,js,html,css)](https://skillicons.dev)
-
-**AI / ML**
-[![My Skills](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn)](https://skillicons.dev)
-&nbsp;![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?logo=xgboost&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?logo=yolo&logoColor=black)
-![LightGBM](https://img.shields.io/badge/LightGBM-02569B?logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-FF0051?logoColor=white)
-
-**Time Series & LLM Agents**
-![Chronos](https://img.shields.io/badge/Chronos-555555)
-![TimesFM](https://img.shields.io/badge/TimesFM-4285F4?logo=google&logoColor=white)
-![PatchTST](https://img.shields.io/badge/PatchTST-555555)
-![ReAct](https://img.shields.io/badge/ReAct_Agents-7B61FF)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
-
-**Backend & Web**
-[![My Skills](https://skillicons.dev/icons?i=fastapi,flask,react,postgres,supabase)](https://skillicons.dev)
-
-**Tools & Platforms**
-[![My Skills](https://skillicons.dev/icons?i=docker,git,github,gcp,vscode,androidstudio,figma)](https://skillicons.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Athiphat_Sunsit-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athiphat-sunsit-39737934b)
+[![Email](https://img.shields.io/badge/Email-athiphatsunsit@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:athiphatsunsit@gmail.com)
 
 ---
 
-## 🚀 Projects
+### How I work
 
-> 📚 Projects tagged with a **CN-course badge** (CN230 / CN240 / CN332 / CN340) were built as **academic coursework** at the Department of Computer Engineering, Thammasat University.
+- **Start from the decision, not the model.** Who acts on the output, and what does a wrong answer cost them?
+- **Report against a baseline.** A number without a rule-based, no-change or majority-class baseline says very little.
+- **Fix the test before running it.** Pre-registered rules, leakage checks and walk-forward splits, because a backtest that looks too good usually is.
 
-### 🤖 Kibo Robot Programming Challenge 2025 (JAXA · NSTDA)
+### Highlights
 
-![Role](https://img.shields.io/badge/Role-Team_Leader-blue?style=for-the-badge)
-![Rank](https://img.shields.io/badge/Rank-6th_of_92_Teams_(Thailand_National_Round)-success?style=for-the-badge)
-![Award](https://img.shields.io/badge/Award-Best_Presentation-gold?style=for-the-badge)
-
-**Theme:** Space Treasure Hunt with NASA's Astrobee Robot 🤖🛰️
-
-As **Team Leader** of team **"SENSUAY"**, I managed the project timeline and led development of autonomous navigation and vision systems in **Java (Android)**. We placed **6th of 92 teams** (280.27 points, 3.1% behind 1st) and won the **Best Presentation Award** for outstanding technical communication.
-
-**Key technical work:**
-- **Computer Vision (OpenCV):** Lens undistortion, ArUco marker tracking, and perspective warping (homography) to turn angled camera feeds into precise bird's-eye views.
-- **ML pipeline:** Curated a custom 2,500-image dataset and trained **YOLOv8n**, then converted and deployed it as **TensorFlow Lite (.tflite)** for on-device inference.
-- **Route planning:** Covered 4 search areas from 3 camera stops under a 5-minute limit, trading bonus time against time-remaining points.
-- **Control:** Quaternion-based kinematics and vector translation for accurate movement in a microgravity simulation.
-
-🔗 [KiboTeamSENSUAY repository](https://github.com/athiphat67/KiboTeamSENSUAY)
+🏆 **Top 15 of 306 teams**: NITMX Fintech Bootcamp 2026 &nbsp;·&nbsp; 🥇 **6th of 92 + Best Presentation**: Kibo-RPC 2025 (JAXA) &nbsp;·&nbsp; 🩻 **Selected exhibitor, 90 of 230+**: BRIDGE-AI Summit 2026
 
 ---
 
-### 🛡️ Zero Scam Shield — NITMX Fintech Bootcamp 2026
+## Selected work
 
-![Role](https://img.shields.io/badge/Role-Team_Lead-blue?style=for-the-badge)
-![Rank](https://img.shields.io/badge/Finalist-Top_15_of_306_Teams-success?style=for-the-badge)
+| Project | The problem | Result | My role |
+|---|---|---|---|
+| 🛡️ **Zero Scam Shield**<br><sub>NITMX Fintech Bootcamp 2026</sub> | Banks can confirm *who* pressed "transfer", but not whether the reason they were given is real. Scam victims keep paying for days. | Flags **60.6%** of staged scams *before* the largest transfer at a 0.2% alert rate (rule-based baseline: 3.9%) | Team Lead · research, modelling, pitch |
+| 🩻 **[BRIDGE-AI](https://github.com/athiphat67/bridge-ai-demo)**<br><sub>Chulalongkorn Medicine</sub> | A child's first knee X-ray shows the injury but not whether the leg will grow unevenly. | Growth-plate detector **mAP@0.5 0.928**; fracture classifier accuracy **0.902** vs 0.804 baseline | Tech Lead · data science, AI |
+| 📈 **Intraday Close Forecasting**<br><sub>CN340 · KBANK & ADVANC</sub> | Predict today's close for two SET stocks, before the market tells you. | **6.4%** / **4.1%** lower MSE than a no-change baseline over ~890 held-out days. 37 alternatives benchmarked. | Price-regression lead |
+| 🏅 **[นักขุดทอง (Gold Digger)](https://github.com/athiphat67/CN240_DATA-SCIENCE-FOR-SIGNAL-PROCESSING_PROJECT)**<br><sub>CN240 · gold signals</sub> | Small retail gold traders need to know *when* an entry is worth the spread. | Ranker profitable in **8 of 9** walk-forward folds; **4 weeks live** with real money (78 trades) | Team Lead · team of 10 |
+| 🤖 **[Team SENSUAY](https://github.com/athiphat67/KiboTeamSENSUAY)**<br><sub>Kibo-RPC 2025 · Astrobee</sub> | A space robot has 5 minutes to find, identify and report items. Every second and every wrong label costs points. | **280.27 pts**, 3.1% behind 1st; **6th of 92** + Best Presentation | Team Lead · vision, route planning |
 
-**Theme:** Stopping authorized-push-payment scams before the money leaves 💸🚨
+<details>
+<summary><b>More detail on each project</b></summary>
 
-As **Team Lead** (research, data science & pitch), I built the detection model behind our *Trust Provenance* idea: check when the trust between two accounts was formed and how, then brake a transfer that looks like a staged scam.
+#### 🛡️ Zero Scam Shield (*Trust Provenance*)
+- Analyzed **185 AOC 1441 scam cases**. The 15% that used small fake payouts before escalating caused **43% of losses**. That pattern became the detection target.
+- **LightGBM + TreeSHAP reason codes**, so every alert says *why*. On 1.4M simulated payments it roughly doubled a new-payee control (30.3%).
+- Pre-registered the test with **48 leakage checks**. We also found a tie-handling bug that had inflated an earlier result (46.5% reported, 22.7% real) and corrected it.
+- <sub>Code private: contains case data.</sub>
 
-**Key technical work:**
-- **Case research:** Analyzed 185 real scam cases — the 15% that used small fake payouts before escalating caused **43% of losses**.
-- **Detection model:** A **LightGBM** detector with **TreeSHAP reason codes** that flags staged scams *before* the largest transfer.
-- **Results:** **60.6% recall** at 20 alerts per 10,000 payments on 1.4M simulated payments, against **3.9%** for the rule-based baseline and **30.3%** for a new-payee control.
-- **Evaluation rigor:** Pre-registered the test with 48 leakage checks. Found a tie-handling bug that had inflated an earlier result (22.7% reported as 46.5%) and corrected it.
+#### 🩻 BRIDGE-AI: pediatric knee growth-plate risk
+- Two-stage pipeline: YOLOv8n finds the growth plate, ResNet-18 classifies fracture. Both are served as **ONNX via OpenCV**, so no PyTorch runs in production.
+- Risk scoring is transparent formulas, not a black box, so a doctor can explain a "High" result.
+- Only 55 X-rays (18 fractures), with fracture recall 0.67. That limitation is reported, not hidden.
 
-**Stack:** Python · LightGBM · SHAP · pandas
+#### 📈 Intraday close forecasting (KBANK, ADVANC)
+- Huber regression (morning close) and HistGradientBoosting (official close) built on overnight futures and closing-auction signals.
+- Selection rules were fixed **before** testing. LSTM, PatchTST, CNNs, Chronos and TimesFM were all tried, and none clearly beat the simpler models.
+- Deployment bundle with a self-test, a hash-pinned environment and on-time logged predictions. <sub>Code private: licensed market data.</sub>
 
----
+#### 🏅 Gold Digger: LambdaMART ranker + ReAct LLM agent
+- Framed as **learning-to-rank** ("is this bar a good entry?") rather than price prediction.
+- Two independent engines: an XGBoost ranker, and a ReAct agent with Pydantic outputs and retries across 7 LLM providers. Signals go to Discord and Telegram. A human places every trade.
 
-### 🦴 Pediatric Knee X-ray Prognosis — BRIDGE-AI Summit 2026 (Chulalongkorn Medicine)
+#### 🤖 Team SENSUAY: Kibo-RPC 2025
+- OpenCV pipeline (undistortion → ArUco pose → homography) feeding a YOLOv8n model trained on 2,500 labelled images and exported to TFLite to run on the robot.
 
-![Role](https://img.shields.io/badge/Role-Tech_Lead-blue?style=for-the-badge)
-![Selected](https://img.shields.io/badge/Selected_Exhibitor-90_of_230%2B_Projects-success?style=for-the-badge)
+</details>
 
-A prototype that helps assess children's knee X-rays. I led research and system design for a team of 4.
-
-- **Detection:** **YOLOv8n** growth-plate detector — **mAP@0.5 0.928**.
-- **Classification:** **ResNet-18** fracture classifier on 55 X-rays (18 fractures); 5-fold CV accuracy **0.902** vs 0.804 baseline, fracture recall 0.67.
-- **Documentation:** Wrote a model card with the full cross-validation results and limits of the small dataset.
-
-**Stack:** PyTorch · YOLOv8 · ResNet-18
-
-🔗 [Demo repository](https://github.com/athiphat67/bridge-ai-demo)
-
----
-
-### 📈 Intraday Close Price Forecasting — KBANK & ADVANC
-
-![Course](https://img.shields.io/badge/CN340-Machine_Learning-B71C1C?style=for-the-badge)
-![Role](https://img.shields.io/badge/Role-Price_Regression_Lead-blue?style=for-the-badge)
-
-Predicts the morning close and official close for two Thai stocks from overnight futures and closing-auction signals.
-
-- **Models:** Huber regression (morning close) and HistGradientBoosting (official close) cut MSE vs a no-change baseline by **6.4%** and **4.1%** over ~890 held-out days.
-- **Benchmark:** Fixed the selection rules *before* testing, then compared 37 alternatives (LSTM, PatchTST, CNNs, Chronos, TimesFM) — none clearly beat the chosen models.
-
-**Stack:** Python · scikit-learn · PyTorch · Chronos · TimesFM
+<sub>Course projects (CN230 / CN240 / CN332 / CN340) are team coursework at the Department of Computer Engineering, Thammasat University. Also built: [Purrfect Stay](https://github.com/athiphat67/CN230-Group-Project) (PostgreSQL schema design, raw SQL, Flask) and [BaanHao](https://github.com/theepop66/CN332-group-project) (OO design, LINE chatbot with RAG).</sub>
 
 ---
 
-### 🏅 นักขุดทอง (Gold Digger) — Gold Trading AI Signal Generator
+## Toolbox
 
-![Course](https://img.shields.io/badge/CN240-Data_Science_for_Signal_Processing-4A148C?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Deployed-blue?style=for-the-badge)
-
-Two **independent** signal engines — an **XGBoost LambdaMART** ranker and a **ReAct LLM agent** (with news sentiment) — that watch live HSH965 gold prices and push **BUY / SELL / HOLD** signals to Discord & Telegram roughly every 10 minutes. It advises a human trader; **it never places a trade automatically.**
-
-- **Team Lead** of a 10-person team.
-- The LambdaMART ranker was profitable in **8 of 9 walk-forward folds**.
-- The ReAct agent uses Pydantic outputs and retries across 7 LLM providers.
-- Traded live with real money for 4 weeks (78 trades) and compared live results with the backtest.
-
-**Stack:** XGBoost · FastAPI · Gradio · React · Supabase
-
-🔗 [Source repository](https://github.com/athiphat67/CN240_DATA-SCIENCE-FOR-SIGNAL-PROCESSING_PROJECT) 
-
----
-
-### 🐱 Purrfect Stay — Pet Hotel Management System
-
-![Course](https://img.shields.io/badge/CN230-Database_Systems-336791?style=for-the-badge)
-
-Full-stack web app for running a pet boarding hotel — room booking, check-in/out, daily care logging, billing, inventory, staff management, and analytics. Built with emphasis on relational database design and **raw SQL**.
-
-**Stack:** PostgreSQL (Supabase) · Flask · psycopg2 · JWT auth · Docker
-
-🔗 [Repository](https://github.com/athiphat67/CN230-Group-Project)
-
----
-
-### 🏠 BaanHao — Smart Living Management System
-
-![Course](https://img.shields.io/badge/CN332-OO_Analysis_&_Design-2E7D32?style=for-the-badge)
-
-Property-management platform for housing estates and condominiums that streamlines juristic-person workflows and improves the resident experience — including a **LINE OA chatbot powered by RAG** for handling resident inquiries.
-
-**Focus:** Object-Oriented Analysis & Design · RAG chatbot
-
-🔗 [Repository](https://github.com/theepop66/CN332-group-project)
-
----
-
-## 📊 GitHub Stats
-
-![Athiphat's GitHub stats](https://github-readme-stats.vercel.app/api?username=athiphat67&show_icons=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=athiphat67&layout=compact&hide_border=true)
-
----
-
-## 📫 Contact
-
-[![Email](https://img.shields.io/badge/Email-athiphatsunsit@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:athiphatsunsit@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Athiphat_Sunsit-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athiphat-sunsit-39737934b)
-[![GitHub](https://img.shields.io/badge/GitHub-athiphat67-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/athiphat67)
+| | |
+|---|---|
+| **ML & vision** | PyTorch · scikit-learn · XGBoost · LightGBM · SHAP · YOLOv8 · OpenCV · TensorFlow Lite · ONNX |
+| **Time series** | Walk-forward validation · bootstrap CIs · LSTM · PatchTST · Chronos · TimesFM |
+| **LLM agents** | ReAct · Pydantic structured output · Gemini / OpenAI APIs · OpenRouter · FinBERT |
+| **Data & backend** | Python (pandas, NumPy) · SQL · PostgreSQL / Supabase · FastAPI · Flask |
+| **Ship it** | Docker · React · Git · Android (Java) |
