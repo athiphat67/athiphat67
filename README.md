@@ -25,9 +25,9 @@
 
 | Project | The problem | Result | My role |
 |---|---|---|---|
-| 🛡️ **Zero Scam Shield**<br><sub>NITMX Fintech Bootcamp 2026</sub> | Banks can confirm *who* pressed "transfer", but not whether the reason they were given is real. Scam victims keep paying for days. | Flags **60.6%** of staged scams *before* the largest transfer at a 0.2% alert rate (rule-based baseline: 3.9%) | Team Lead · research, modelling, pitch |
+| 🛡️ **[Zero Scam Shield](https://github.com/athiphat67/zero-scam-shield)**<br><sub>NITMX Fintech Bootcamp 2026</sub> | Banks can confirm *who* pressed "transfer", but not whether the reason they were given is real. Scam victims keep paying for days. | Flags **60.6%** of staged scams *before* the largest transfer at a 0.2% alert rate (rule-based baseline: 3.9%) | Team Lead · research, modelling, pitch |
 | 🩻 **[BRIDGE-AI](https://github.com/athiphat67/bridge-ai-demo)**<br><sub>Chulalongkorn Medicine</sub> | A child's first knee X-ray shows the injury but not whether the leg will grow unevenly. | Growth-plate detector **mAP@0.5 0.928**; fracture classifier accuracy **0.902** vs 0.804 baseline | Tech Lead · data science, AI |
-| 📈 **Intraday Close Forecasting**<br><sub>CN340 · KBANK & ADVANC</sub> | Predict today's close for two SET stocks, before the market tells you. | **6.4%** / **4.1%** lower MSE than a no-change baseline over ~890 held-out days. 37 alternatives benchmarked. | Price-regression lead |
+| 📈 **[Intraday Close Forecasting](https://github.com/athiphat67/thai-stock-close-forecasting)**<br><sub>CN340 · KBANK & ADVANC</sub> | Predict today's close for two SET stocks, before the market tells you. | **6.4%** / **4.1%** lower MSE than a no-change baseline over ~890 held-out days. ~40 alternative models benchmarked. | Price-regression lead |
 | 🏅 **[นักขุดทอง (Gold Digger)](https://github.com/athiphat67/CN240_DATA-SCIENCE-FOR-SIGNAL-PROCESSING_PROJECT)**<br><sub>CN240 · gold signals</sub> | Small retail gold traders need to know *when* an entry is worth the spread. | Ranker profitable in **8 of 9** walk-forward folds; **4 weeks live** with real money (78 trades) | Team Lead · team of 10 |
 | 🤖 **[Team SENSUAY](https://github.com/athiphat67/KiboTeamSENSUAY)**<br><sub>Kibo-RPC 2025 · Astrobee</sub> | A space robot has 5 minutes to find, identify and report items. Every second and every wrong label costs points. | **280.27 pts**, 3.1% behind 1st; **6th of 92** + Best Presentation | Team Lead · vision, route planning |
 
@@ -38,7 +38,7 @@
 - Analyzed **185 AOC 1441 scam cases**. The 15% that used small fake payouts before escalating caused **43% of losses**. That pattern became the detection target.
 - **LightGBM + TreeSHAP reason codes**, so every alert says *why*. On 1.4M simulated payments it roughly doubled a new-payee control (30.3%).
 - Pre-registered the test with **48 leakage checks**. We also found a tie-handling bug that had inflated an earlier result (46.5% reported, 22.7% real) and corrected it.
-- <sub>Code private: contains case data.</sub>
+- <sub>The public repo runs on a synthetic simulator only, so no real case or bank data is included.</sub>
 
 #### 🩻 BRIDGE-AI: pediatric knee growth-plate risk
 - Two-stage pipeline: YOLOv8n finds the growth plate, ResNet-18 classifies fracture. Both are served as **ONNX via OpenCV**, so no PyTorch runs in production.
@@ -48,7 +48,7 @@
 #### 📈 Intraday close forecasting (KBANK, ADVANC)
 - Huber regression (morning close) and HistGradientBoosting (official close) built on overnight futures and closing-auction signals.
 - Selection rules were fixed **before** testing. LSTM, PatchTST, CNNs, Chronos and TimesFM were all tried, and none clearly beat the simpler models.
-- Deployment bundle with a self-test, a hash-pinned environment and on-time logged predictions. <sub>Code private: licensed market data.</sub>
+- Deployment bundle with a self-test, a hash-pinned environment and on-time logged predictions. <sub>Licensed raw market data is withheld.</sub>
 
 #### 🏅 Gold Digger: LambdaMART ranker + ReAct LLM agent
 - Framed as **learning-to-rank** ("is this bar a good entry?") rather than price prediction.
